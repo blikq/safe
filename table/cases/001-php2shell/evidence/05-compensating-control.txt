@@ -1,0 +1,4 @@
+PHP Version => 8.4.26
+PHP Version => 8.4.26
+expose_php => Off => Off
+session.upload_progress.enabled => Off => Off

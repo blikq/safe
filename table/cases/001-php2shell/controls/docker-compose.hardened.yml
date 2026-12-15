@@ -1,0 +1,23 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        PHP_VERSION: "8.4.27"
+    image: php2shell-web:8.4.27-hardened
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /var/run/apache2
+      - /var/lock/apache2
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_BIND_SERVICE
+      - SETUID
+      - SETGID
+    environment:
+      DB_PASS: "R0tated_Lab_Secret_2026!"
+    volumes:
+      - ../controls/99-hardening.ini:/usr/local/etc/php/conf.d/99-hardening.ini:ro
+      - ../controls/apache-logging.conf:/etc/apache2/conf-enabled/99-forensic-log.conf:ro

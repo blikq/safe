@@ -1,0 +1,7 @@
+USER                PID                 %CPU                %MEM                VSZ                 RSS                 TTY                 STAT                START               TIME                COMMAND
+root                30067               0.0                 0.1                 190524              29828               ?                   Ss                  14:08               0:00                apache2 -DFOREGROUND
+www-data            30180               0.0                 0.1                 191020              20264               ?                   S                   14:08               0:00                apache2 -DFOREGROUND
+www-data            30181               0.0                 0.0                 190556              9512                ?                   S                   14:08               0:00                apache2 -DFOREGROUND
+www-data            30182               0.0                 0.0                 190556              9512                ?                   S                   14:08               0:00                apache2 -DFOREGROUND
+www-data            30183               0.0                 0.0                 190556              9512                ?                   S                   14:08               0:00                apache2 -DFOREGROUND
+www-data            30184               0.0                 0.0                 190556              9512                ?                   S                   14:08               0:00                apache2 -DFOREGROUND

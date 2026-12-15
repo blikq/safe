@@ -1,0 +1,25 @@
+----
+type=PROCTITLE msg=audit(12/15/2026 14:16:18.394:2508) : proctitle=auditctl -a always,exit -F arch b64 -S execve -F uid 33 -k php2shell_exec 
+type=SYSCALL msg=audit(12/15/2026 14:16:18.394:2508) : arch=x86_64 syscall=sendto success=yes exit=1072 a0=0x4 a1=0x7ffe32686880 a2=0x430 a3=0x0 items=0 ppid=33353 pid=33354 auid=blikq uid=root gid=root euid=root suid=root fsuid=root egid=root sgid=root fsgid=root tty=pts4 ses=3 comm=auditctl exe=/usr/sbin/auditctl subj=unconfined key=(null) 
+type=CONFIG_CHANGE msg=audit(12/15/2026 14:16:18.394:2508) : auid=blikq ses=3 subj=unconfined op=add_rule key=php2shell_exec list=exit res=yes 
+----
+type=PROCTITLE msg=audit(12/15/2026 14:18:52.483:2535) : proctitle=sh -c id && whoami 
+type=PATH msg=audit(12/15/2026 14:18:52.483:2535) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=9439124 dev=00:64 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/15/2026 14:18:52.483:2535) : item=0 name=/usr/bin/sh inode=9438563 dev=00:64 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/15/2026 14:18:52.483:2535) : cwd=/var/www/html 
+type=EXECVE msg=audit(12/15/2026 14:18:52.483:2535) : argc=3 a0=sh a1=-c a2=id && whoami 
+type=SYSCALL msg=audit(12/15/2026 14:18:52.483:2535) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x9c6e7801340 a1=0x9c6e76bafc0 a2=0x9c6e772cf20 a3=0x0 items=2 ppid=30043 pid=34471 auid=unset uid=www-data gid=www-data euid=www-data suid=www-data fsuid=www-data egid=www-data sgid=www-data fsgid=www-data tty=pts0 ses=unset comm=sh exe=/usr/bin/dash subj=docker-default key=php2shell_exec 
+----
+type=PROCTITLE msg=audit(12/15/2026 14:18:52.486:2536) : proctitle=id 
+type=PATH msg=audit(12/15/2026 14:18:52.486:2536) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=9439124 dev=00:64 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/15/2026 14:18:52.486:2536) : item=0 name=/usr/bin/id inode=9438624 dev=00:64 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/15/2026 14:18:52.486:2536) : cwd=/var/www/html 
+type=EXECVE msg=audit(12/15/2026 14:18:52.486:2536) : argc=1 a0=id 
+type=SYSCALL msg=audit(12/15/2026 14:18:52.486:2536) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5ad66c61e980 a1=0x5ad66c61e8c0 a2=0x5ad66c61e8d0 a3=0x8 items=2 ppid=34471 pid=34477 auid=unset uid=www-data gid=www-data euid=www-data suid=www-data fsuid=www-data egid=www-data sgid=www-data fsgid=www-data tty=pts0 ses=unset comm=id exe=/usr/bin/id subj=docker-default key=php2shell_exec 
+----
+type=PROCTITLE msg=audit(12/15/2026 14:18:52.487:2537) : proctitle=whoami 
+type=PATH msg=audit(12/15/2026 14:18:52.487:2537) : item=1 name=/lib64/ld-linux-x86-64.so.2 inode=9439124 dev=00:64 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(12/15/2026 14:18:52.487:2537) : item=0 name=/usr/bin/whoami inode=9438770 dev=00:64 mode=file,755 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(12/15/2026 14:18:52.487:2537) : cwd=/var/www/html 
+type=EXECVE msg=audit(12/15/2026 14:18:52.487:2537) : argc=1 a0=whoami 
+type=SYSCALL msg=audit(12/15/2026 14:18:52.487:2537) : arch=x86_64 syscall=execve success=yes exit=0 a0=0x5ad66c61e980 a1=0x5ad66c61e8c0 a2=0x5ad66c61e8d0 a3=0x8 items=2 ppid=34471 pid=34478 auid=unset uid=www-data gid=www-data euid=www-data suid=www-data fsuid=www-data egid=www-data sgid=www-data fsgid=www-data tty=pts0 ses=unset comm=whoami exe=/usr/bin/whoami subj=docker-default key=php2shell_exec 

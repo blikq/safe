@@ -1,0 +1,4 @@
+PHP Version => 8.4.26
+PHP Version => 8.4.26
+memory_limit => 128M => 128M
+session.upload_progress.enabled => On => On

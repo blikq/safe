@@ -1,0 +1,13 @@
+web-1  | AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 172.18.0.3. Set the 'ServerName' directive globally to suppress this message
+web-1  | AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 172.18.0.3. Set the 'ServerName' directive globally to suppress this message
+web-1  | [Tue Dec 15 12:22:39.117977 2026] [mpm_prefork:notice] [pid 1:tid 1] AH00163: Apache/2.4.69 (Debian) PHP/8.4.26 configured -- resuming normal operations
+web-1  | [Tue Dec 15 12:22:39.118061 2026] [core:notice] [pid 1:tid 1] AH00094: Command line: 'apache2 -D FOREGROUND'
+web-1  | 172.18.0.1 - - [15/Dec/2026:12:22:40 +0000] "GET / HTTP/1.1" 200 227 "-" "curl/8.5.0"
+web-1  | [Tue Dec 15 12:27:54.041298 2026] [mpm_prefork:notice] [pid 1:tid 1] AH00170: caught SIGWINCH, shutting down gracefully
+web-1  | AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 172.18.0.3. Set the 'ServerName' directive globally to suppress this message
+web-1  | AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 172.18.0.3. Set the 'ServerName' directive globally to suppress this message
+web-1  | [Tue Dec 15 12:27:55.615701 2026] [mpm_prefork:notice] [pid 1:tid 1] AH00163: Apache/2.4.69 (Debian) PHP/8.4.26 configured -- resuming normal operations
+web-1  | [Tue Dec 15 12:27:55.615758 2026] [core:notice] [pid 1:tid 1] AH00094: Command line: 'apache2 -D FOREGROUND'
+web-1  | 172.18.0.1 - - [15/Dec/2026:12:27:56 +0000] "GET / HTTP/1.1" 200 61 "multipart/form-data; boundary=test" "curl/8.5.0"
+web-1  | 172.18.0.1 - - [15/Dec/2026:12:37:58 +0000] "POST /index.php HTTP/1.1" 200 61 "multipart/form-data; boundary=------------------------UG205xCahNUULXFAQ0qa8w" "curl/8.5.0"
+web-1  | 172.18.0.1 - - [15/Dec/2026:12:38:11 +0000] "POST /index.php HTTP/1.1" 200 61 "multipart/form-data; boundary=------------------------brs5ObclsFi8oGSpSqRo36" "curl/8.5.0"
